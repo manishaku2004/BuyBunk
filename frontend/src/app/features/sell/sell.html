@@ -1,0 +1,88 @@
+
+<div class="sell-container">
+
+  <div class="sell-card">
+
+    <h1>Sell Your Product</h1>
+    <p>Give your unused items a new home!</p>
+
+    <form #sellForm="ngForm" (ngSubmit)="addProduct()">
+
+      <label>Product Name</label>
+      <input
+        type="text"
+        name="name"
+        [(ngModel)]="product.name"
+        placeholder="Enter product name"
+        required
+      />
+
+      <label>Description</label>
+      <textarea
+        name="description"
+        [(ngModel)]="product.description"
+        placeholder="Describe your product"
+        required
+      ></textarea>
+
+      <label>Category</label>
+      <select
+        name="category"
+        [(ngModel)]="product.category"
+        required
+      >
+        <option value="">Select Category</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Books">Books</option>
+        <option value="Furniture">Furniture</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Others">Others</option>
+      </select>
+
+      <label>Price (₹)</label>
+      <input
+        type="number"
+        name="price"
+        [(ngModel)]="product.price"
+        placeholder="Enter price"
+        min="1"
+        required
+      />
+
+      <label>Product Condition</label>
+      <select
+        name="condition"
+        [(ngModel)]="product.condition"
+        required
+      >
+        <option value="">Select Condition</option>
+        <option value="New">New</option>
+        <option value="Like New">Like New</option>
+        <option value="Good">Good</option>
+        <option value="Fair">Fair</option>
+      </select>
+
+      <label>Product Image URL</label>
+      <input
+        type="url"
+        name="image"
+        [(ngModel)]="product.image"
+        placeholder="Paste image URL"
+      />
+
+      <button type="submit" [disabled]="sellForm.invalid">
+        Submit Product
+      </button>
+
+    </form>
+
+    @if (successMessage) {
+      <div class="success-message">
+        {{ successMessage }}
+      </div>
+    }
+
+  </div>
+
+</div>

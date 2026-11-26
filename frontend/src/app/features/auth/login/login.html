@@ -1,0 +1,148 @@
+
+<div class="login-container">
+
+  <div class="login-card">
+
+    <!-- Logo -->
+    <div class="logo">
+      <span class="logo-icon">B</span>
+      <h2>Buy<span>Bunk</span></h2>
+    </div>
+
+    <!-- Heading -->
+    <div class="heading">
+      <h1>Welcome Back!</h1>
+      <p>Login to your student marketplace account.</p>
+    </div>
+
+    <form (ngSubmit)="login()" #loginForm="ngForm">
+
+      <!-- Email -->
+      <div class="form-group">
+        <label>Email Address</label>
+        <input
+          type="email"
+          name="email"
+          [(ngModel)]="email"
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label>Password</label>
+
+        <div class="password-box">
+          <input
+            type="password"
+            name="password"
+            [(ngModel)]="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+      </div>
+
+      <!-- Role Selection -->
+      <div class="form-group">
+
+        <label>Login As</label>
+
+        <div class="role-selection">
+
+          <!-- Buyer -->
+          <label
+            class="role-option"
+            [class.active]="selectedRole === 'buyer'"
+          >
+
+            <input
+              type="radio"
+              name="role"
+              value="buyer"
+              [(ngModel)]="selectedRole"
+              required
+            />
+
+            <span>🛍️ Buyer</span>
+
+          </label>
+
+          <!-- Seller -->
+          <label
+            class="role-option"
+            [class.active]="selectedRole === 'seller'"
+          >
+
+            <input
+              type="radio"
+              name="role"
+              value="seller"
+              [(ngModel)]="selectedRole"
+              required
+            />
+
+            <span>🏪 Seller</span>
+
+          </label>
+
+        </div>
+      </div>
+
+      <!-- Error Message -->
+      @if (errorMessage) {
+        <p class="error-message">
+          {{ errorMessage }}
+        </p>
+      }
+
+      <!-- Remember Me -->
+      <div class="form-options">
+
+        <label class="remember">
+          <input
+            type="checkbox"
+            name="rememberMe"
+          />
+          Remember me
+        </label>
+
+        <a routerLink="/forgot-password">
+          Forgot Password?
+        </a>
+
+      </div>
+
+      <!-- Login Button -->
+      <button
+        type="submit"
+        class="login-btn"
+        [disabled]="loginForm.invalid || loading"
+      >
+        {{ loading ? 'Logging in...' : 'Login to Account' }}
+      </button>
+
+    </form>
+
+    <!-- Divider -->
+    <div class="divider">
+      <span>OR</span>
+    </div>
+
+    <!-- Register -->
+    <p class="register-text">
+      Don't have an account?
+      <a routerLink="/register">Create Account</a>
+    </p>
+
+    <!-- Terms -->
+    <p class="terms">
+      By continuing, you agree to our
+      <a href="#">Terms</a> and
+      <a href="#">Privacy Policy</a>.
+    </p>
+
+  </div>
+
+</div>

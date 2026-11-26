@@ -1,0 +1,46 @@
+
+<section class="section">
+
+  <h2>{{ categoryName | titlecase }}</h2>
+
+  <p class="subtitle">
+    Products available in this category
+  </p>
+
+  <div class="product-grid">
+
+    @for (product of categoryProducts; track product.id) {
+
+      <div class="product-card">
+
+        <img [src]="product.image" [alt]="product.name">
+
+        <div class="product-info">
+
+          <span class="condition">
+            {{ product.condition }}
+          </span>
+
+          <h3>{{ product.name }}</h3>
+
+          <p class="price">₹{{ product.price }}</p>
+
+          <button
+            class="view-btn"
+            (click)="viewDetails(product.id)">
+            View Details
+          </button>
+
+        </div>
+
+      </div>
+
+    } @empty {
+
+      <p>No products available in this category.</p>
+
+    }
+
+  </div>
+
+</section>

@@ -1,0 +1,45 @@
+
+<header class="navbar">
+  <div class="logo">
+    <span class="logo-icon">B</span>
+    <span>Buy<span class="highlight">Bunk</span></span>
+  </div>
+
+  <nav class="nav-links">
+    <a routerLink="/" routerLinkActive="active"
+       [routerLinkActiveOptions]="{exact:true}">Home</a>
+
+    <a routerLink="/marketplace" routerLinkActive="active">Marketplace</a>
+
+    <a routerLink="/hostel-exit" routerLinkActive="active">Hostel Exit</a>
+
+    <a routerLink="/need-matching" routerLinkActive="active">Find Items</a>
+  </nav>
+
+  
+<div class="nav-actions">
+
+  <a routerLink="/cart" class="cart">
+    <span>🛒</span>
+    <span>Cart</span>
+  </a>
+
+  @if (authService.currentUser(); as user) {
+
+    <span class="user-name" style="color: white;">{{ user.name }}</span>
+
+    <button class="login-btn" (click)="logout()">
+      Logout
+    </button>
+
+  } @else {
+
+    <a routerLink="/login" class="login-btn">
+      Login
+    </a>
+
+  }
+
+</div>
+
+</header>

@@ -1,0 +1,129 @@
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="tagline">WELCOME TO BUYBUNK</p>
+
+    <h1>Buy Smart. Sell Easy. Share More.</h1>
+
+    <p>
+      Your campus marketplace to buy, sell and exchange
+      products with fellow students.
+    </p>
+
+    
+<div class="search-box">
+  <input
+    type="text"
+    placeholder="Search books, laptops, furniture..."
+    [(ngModel)]="searchText"
+    (keyup.enter)="searchProducts()"
+  >
+
+  <button (click)="searchProducts()">Search</button>
+</div>
+
+<button class="sell-btn" routerLink="/sell">
+  Start Selling
+</button>
+
+
+   
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="section">
+  <h2>Explore Categories</h2>
+  <p class="subtitle">Find everything you need on campus</p>
+
+  
+<div class="category-grid">
+  @for (category of categories; track category.name) {
+    <div
+      class="category-card"
+      (click)="openCategory(category.name)"
+      style="cursor: pointer;"
+    >
+      <span>{{ category.icon }}</span>
+      <h3>{{ category.name }}</h3>
+    </div>
+  }
+</div>
+
+</section>
+<section class="section">
+
+  <h2>Featured Products</h2>
+
+  <p class="subtitle">
+    Popular products from your campus
+  </p>
+
+  <div class="product-grid">
+
+    <app-product-card></app-product-card>
+
+  </div>
+
+</section>
+
+<!-- Featured Products -->
+<section class="section">
+  <h2>Featured Products</h2>
+  <p class="subtitle">Popular products from your campus</p>
+
+  <div class="product-grid">
+    @for (product of products; track product.name) {
+      <div class="product-card">
+
+        <img [src]="product.image" [alt]="product.name">
+
+        <div class="product-info">
+          <span class="condition">{{ product.condition }}</span>
+
+          <h3>{{ product.name }}</h3>
+
+          <p class="price">₹{{ product.price }}</p>
+
+          <button class="view-btn">View Details</button>
+        </div>
+
+      </div>
+    }
+  </div>
+</section>
+
+<!-- Hostel Exit -->
+<section class="hostel-section">
+  <div>
+    <h2>Leaving Your Hostel?</h2>
+    <p>
+      Sell your extra belongings easily before leaving your hostel.
+    </p>
+    <button>Explore Hostel Deals</button>
+  </div>
+</section>
+
+
+<!-- How It Works -->
+<section class="section">
+  <h2>How BuyBunk Works</h2>
+
+  <div class="steps">
+    <div>
+      <h3>01. Register</h3>
+      <p>Create your student account.</p>
+    </div>
+
+    <div>
+      <h3>02. Discover</h3>
+      <p>Find products around your campus.</p>
+    </div>
+
+    <div>
+      <h3>03. Connect</h3>
+      <p>Connect with other students and buy or sell.</p>
+    </div>
+  </div>
+</section>

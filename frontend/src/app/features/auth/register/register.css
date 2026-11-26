@@ -1,0 +1,146 @@
+
+.register-container {
+  min-height: 100vh;
+  background: #0b1120;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 480px;
+  background: #111827;
+  border: 1px solid #293244;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.logo-icon {
+  background: #8b5cf6;
+  color: white;
+  padding: 9px 14px;
+  border-radius: 9px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo h2 {
+  color: white;
+  margin: 0;
+}
+
+.logo h2 span {
+  color: #a78bfa;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.heading h1 {
+  color: white;
+  font-size: 26px;
+}
+
+.heading p {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  color: #e5e7eb;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  color: white;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #8b5cf6;
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.terms-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #d1d5db;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 22px 0;
+}
+
+.terms-check input {
+  margin-top: 3px;
+  accent-color: #8b5cf6;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: #7c3aed;
+}
+
+.login-text {
+  text-align: center;
+  color: #d1d5db;
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+.login-text a {
+  color: #a78bfa;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 25px 20px;
+  }
+
+  .heading h1 {
+    font-size: 22px;
+  }
+}

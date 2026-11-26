@@ -1,0 +1,179 @@
+
+:host {
+  display: block;
+  background: #10101a;
+  color: white;
+  min-height: 100vh;
+}
+
+.hero {
+  padding: 90px 8%;
+  background: linear-gradient(120deg, #20143d, #10101a);
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.tagline {
+  color: #b58aff;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+.hero p {
+  color: #b8b8c8;
+  line-height: 1.7;
+}
+
+.search-box {
+  display: flex;
+  margin: 30px auto;
+  max-width: 600px;
+  gap: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #222232;
+  color: white;
+}
+
+button {
+  background: #8955e9;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sell-btn {
+  margin-top: 10px;
+}
+
+.section {
+  padding: 55px 8%;
+}
+
+.section h2 {
+  font-size: 30px;
+}
+
+.subtitle {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+}
+
+.category-card {
+  background: #20202e;
+  padding: 25px 10px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.category-card span {
+  font-size: 35px;
+}
+
+.category-card h3 {
+  font-size: 15px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  background: #20202e;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.condition {
+  color: #b58aff;
+  font-size: 13px;
+}
+
+.price {
+  color: #b58aff;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.view-btn {
+  width: 100%;
+}
+
+.hostel-section {
+  margin: 30px 8%;
+  padding: 45px;
+  border-radius: 15px;
+  background: #30204c;
+}
+
+.hostel-section p {
+  color: #ddd;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.steps div {
+  background: #20202e;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.steps p {
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

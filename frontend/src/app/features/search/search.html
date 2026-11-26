@@ -1,0 +1,24 @@
+
+<section class="section">
+  <h2>Search Results</h2>
+
+  <p class="subtitle">
+    Results for "{{ searchText }}"
+  </p>
+
+  <div class="product-grid">
+    @for (product of searchResults; track product.id) {
+      <div class="product-card">
+        <img [src]="product.image" [alt]="product.name">
+
+        <div class="product-info">
+          <h3>{{ product.name }}</h3>
+          <span class="condition">{{ product.condition }}</span>
+          <p class="price">₹{{ product.price }}</p>
+        </div>
+      </div>
+    } @empty {
+      <p>No products found. Try another search.</p>
+    }
+  </div>
+</section>
